@@ -1,0 +1,25 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "xprotocol",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Enabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3000,
+            "sshOptions": {
+                "port": 22,
+                "host": "http://localhost:3000/",
+                "username": "cuervoapp"
+            },
+            "driver": "MySQL",
+            "name": "MySQL`",
+            "database": "appnext",
+            "username": "cuervoapp",
+            "password": "cuervojay",
+            "connectionTimeout": 30
+        }
+    ]
+}

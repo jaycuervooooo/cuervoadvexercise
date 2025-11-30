@@ -1,0 +1,297 @@
+/* ================================================== */
+/* CUERVO APP - MODERN GRADIENT DESIGN */
+/* ================================================== */
+
+/* ---------------------------------------------------- */
+/* 1. Base Reset */
+/* ---------------------------------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ---------------------------------------------------- */
+/* 2. Theme Variables & Body Styles */
+/* ---------------------------------------------------- */
+:root {
+  --primary: #6366f1;
+  --primary-dark: #4f46e5;
+  --secondary: #ec4899;
+  --accent: #14b8a6;
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --foreground: #0f172a;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --shadow: rgba(15, 23, 42, 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a;
+    --surface: #1e293b;
+    --foreground: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
+    --shadow: rgba(0, 0, 0, 0.3);
+  }
+}
+
+body {
+  background: linear-gradient(135deg, var(--background) 0%, var(--background) 100%);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  transition: background-color 0.3s, color 0.3s;
+  letter-spacing: 0.3px;
+}
+
+/* ---------------------------------------------------- */
+/* 3. Layout & Component Styles */
+/* ---------------------------------------------------- */
+
+.page-center {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 3rem 1rem;
+  background: linear-gradient(135deg, var(--background) 0%, var(--background) 100%);
+}
+
+.container {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Card Style - Modern Glassmorphism */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 2.5rem;
+  border-radius: 1.25rem;
+  box-shadow: 0 20px 40px var(--shadow);
+  width: 100%;
+  margin-bottom: 2rem;
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 25px 50px var(--shadow);
+}
+
+/* Form Group */
+.form-group {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  align-items: stretch;
+}
+
+@media (max-width: 640px) {
+  .form-group {
+    flex-direction: column;
+  }
+}
+
+/* ---------------------------------------------------- */
+/* 4. Typography */
+/* ---------------------------------------------------- */
+.text-3xl { 
+  font-size: 2.25rem; 
+  line-height: 2.5rem; 
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-2xl { 
+  font-size: 1.875rem; 
+  line-height: 2.25rem;
+  font-weight: 700;
+}
+
+.text-xl { 
+  font-size: 1.25rem; 
+  line-height: 1.75rem;
+  font-weight: 600;
+}
+
+.text-sm { 
+  font-size: 0.875rem; 
+  line-height: 1.25rem;
+}
+
+.font-bold { font-weight: 700; }
+.font-extrabold { font-weight: 800; }
+
+/* ---------------------------------------------------- */
+/* 5. Spacing Utilities */
+/* ---------------------------------------------------- */
+.mb-4 { margin-bottom: 1rem; }
+.mb-2 { margin-bottom: 0.5rem; }
+.mt-4 { margin-top: 1rem; }
+.mt-2 { margin-top: 0.5rem; }
+
+.text-subtle { color: var(--text-muted); }
+.bg-light { background-color: var(--border); }
+.p-3 { padding: 0.75rem; }
+.p-2 { padding: 0.5rem; }
+.rounded-lg { border-radius: 0.5rem; }
+.w-full { width: 100%; }
+.flex-grow { flex-grow: 1; }
+.p-4 { padding: 1rem; }
+.border-b { border-bottom: 1px solid var(--border); }
+
+/* ---------------------------------------------------- */
+/* 6. Input Styling - Modern */
+/* ---------------------------------------------------- */
+.input-field {
+  padding: 0.875rem 1rem;
+  border: 2px solid var(--border);
+  border-radius: 0.75rem;
+  background-color: var(--surface);
+  color: var(--foreground);
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.input-field:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.input-field::placeholder {
+  color: var(--text-muted);
+}
+
+/* ---------------------------------------------------- */
+/* 7. Button Styling - Modern Gradient */
+/* ---------------------------------------------------- */
+
+/* POST Button */
+.post-button {
+  padding: 0.875rem 1.75rem;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.post-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(99, 102, 241, 0.4);
+}
+
+.post-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.post-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Refresh/GET Button */
+.refresh-button {
+  padding: 0.875rem 1.75rem;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: linear-gradient(135deg, var(--accent) 0%, #06d6a0 100%);
+  color: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(20, 184, 166, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.refresh-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(20, 184, 166, 0.4);
+}
+
+.refresh-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.refresh-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ---------------------------------------------------- */
+/* 8. Loader - Animated Gradient */
+/* ---------------------------------------------------- */
+.loader {
+  border: 4px solid var(--border);
+  border-top: 4px solid;
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 2rem auto;
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.2);
+}
+
+@keyframes spin {
+  0% { 
+    transform: rotate(0deg);
+  }
+  100% { 
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------------------------------------------------- */
+/* 9. Flex Utilities */
+/* ---------------------------------------------------- */
+.flex-grow {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 1.5rem;
+  }
+
+  .text-3xl {
+    font-size: 1.875rem;
+  }
+
+  .text-2xl {
+    font-size: 1.5rem;
+  }
+}
